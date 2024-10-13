@@ -10,7 +10,7 @@ No entanto, sabemos que há uma troca. A natureza responde diretamente ao cuidad
 
 A minha solução é buscar uma mudança de perspectiva, engajando as pessoas a cuidar do meio ambiente, utilizando recursos financeiros já existentes no governo. Sabemos que o governo tem cotas orçamentárias destinadas a áreas como saúde, educação e meio ambiente. A ideia do Join Ecology é aproveitar essa verba para promover o cuidado ambiental. Como isso funcionaria?
 
-Vamos considerar um exemplo: um casal que possui uma casa com uma área verde, normalmente usada para descartar lixo ou realizar queimadas. E se o governo, com base na sua cota ambiental, oferecesse um desconto anual no IPTU para aqueles que comprovassem o cuidado e preservação de suas áreas verdes? Nesse cenário, em vez de descartar o lixo de forma inadequada, o casal plantaria árvores e manteria o espaço limpo. Eles então se cadastrariam na plataforma Join Ecology, onde registrariam sua casa, com fotos de antes e depois, e descreveriam as ações realizadas ao longo do ano.
+Vamos considerar um exemplo: um casal possui uma casa com uma área verde, normalmente usada para descartar lixo e realizar queimadas. Neste contexto se o governo, com base na sua cota ambiental, oferecesse um desconto anual no IPTU para aqueles que comprovassem o cuidado e preservação de suas áreas verdes? Nesse cenário, em vez de descartar o lixo de forma inadequada, o casal plantaria árvores e manteria o espaço limpo. Eles então se cadastrariam na plataforma Join Ecology, onde registrariam sua casa, com fotos de antes e depois, e descreveriam as ações realizadas ao longo do ano.
 
 O governo, por sua vez, avaliaria as submissões, enviando um avaliador para verificar se as condições estão de acordo com os requisitos. Se a casa cumprisse os critérios, o casal receberia um desconto no IPTU, proporcional ao cuidado demonstrado. Por exemplo, se pagassem R$350,00, poderiam pagar apenas R$200,00, dependendo do nível de engajamento com a preservação da área verde.
 
@@ -18,7 +18,7 @@ Esse modelo traria benefícios tanto para o meio ambiente quanto para as pessoas
 
 Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comprovar, ao longo de um ano, ações de engajamento ambiental com seus funcionários, como plantio de árvores ou limpeza de terrenos e parques. Em troca, receberiam descontos em impostos.
 
-A Join Ecology seria a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
+A Join Ecology será a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
 
 ## Impacto Esperado:
@@ -29,4 +29,4 @@ Além disso, ao incentivar as pessoas a cuidar de seus próprios espaços, estam
 
 
 ## Requisitos Técnicos:
-Especifique as tecnologias que serão utilizadas no desenvolvimento, como linguagens
+Os requisitos utilizados serão os seguintes: para o back-end, será utilizado PHP; no front-end, será usado Bootstrap; e para o armazenamento de dados, será empregado o MySQL.
