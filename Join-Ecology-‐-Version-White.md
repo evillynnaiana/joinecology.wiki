@@ -21,9 +21,12 @@ Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comp
 A Join Ecology seria a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
 
-Impacto Esperado:
-Discuta os benefícios que o sistema trará para os usuários e para a organização ou comunidade onde ele será aplicado. Como ele impactará o dia a dia das pessoas envolvidas?
+## Impacto Esperado:
+
+Os benefícios são muitos, começando pelo impacto direto na nossa qualidade de vida. Imagine poder sair de casa sem sentir o cheiro da poluição causada pelas queimadas ou ter a tranquilidade de deixar roupas no varal sem que elas fiquem impregnadas de fumaça. Aqueles que frequentam parques em busca de ar fresco poderiam sentir essa mesma sensação de bem-estar em suas próprias casas, graças ao cuidado com suas áreas verdes.
+
+Além disso, ao incentivar as pessoas a cuidar de seus próprios espaços, estamos oferecendo uma forma saudável de ocupar a mente, transformando essa prática em um hobby que alivia o estresse e combate a ansiedade. O impacto das chuvas intensas e das ondas de calor também seria reduzido, pois haveria mais áreas de vegetação, que ajudam a absorver a água e a proteger as casas contra danos climáticos.
 
 
-Requisitos Técnicos:
+## Requisitos Técnicos:
 Especifique as tecnologias que serão utilizadas no desenvolvimento, como linguagens
