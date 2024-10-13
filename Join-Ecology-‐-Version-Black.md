@@ -1,9 +1,8 @@
 ![Logo do sistema](https://github.com/evillynnaiana/joinecology/blob/0188b3f920b34a77d645bbfad588c85ae1613afc/logo_black.png)
-
-## O tema do Sistema:
+## O tema do Sistema🌳: 
 O tema abordará as questões socioambientais, considerando que nosso meio ambiente tem sofrido ataques intensos e está reagindo de maneira drástica. Entre os principais problemas estão as queimadas, a expansão industrial, o aquecimento global, o desmatamento e a poluição. O verdadeiro problema é que, infelizmente, muitas pessoas estão se unindo por causas equivocadas, contribuindo para a destruição de um dos nossos bens mais preciosos: o meio ambiente.
 
-## Descrição do Sistema:
+## Descrição do Sistema📃:
 Sabemos que, nos dias atuais, muitos acreditam que para agir em prol do bem comum é necessário algum tipo de retorno, independentemente da forma. Isso é lamentável, pois, como mencionado anteriormente, o meio ambiente está sendo cada vez mais destruído. Para muitas pessoas, ações simples como não jogar lixo no chão, reduzir queimadas ou plantar uma árvore parecem uma perda de tempo, já que, segundo a maioria, "não há nada em troca".
 
 No entanto, sabemos que há uma troca. A natureza responde diretamente ao cuidado que recebe, e vivemos em um delicado equilíbrio. Quando o meio ambiente está saudável, todos nós nos beneficiamos. Deus, em sua criação, fez tudo perfeito, mas tragédias, como as que recentemente ocorreram no Rio Grande do Sul, são resultado da intervenção humana, que rompe esse equilíbrio.
@@ -21,12 +20,12 @@ Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comp
 A Join Ecology será a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
 
-## Impacto Esperado:
+## Impacto Esperado 🏡:
 
 Os benefícios são muitos, começando pelo impacto direto na nossa qualidade de vida. Imagine poder sair de casa sem sentir o cheiro da poluição causada pelas queimadas ou ter a tranquilidade de deixar roupas no varal sem que elas fiquem impregnadas de fumaça. Aqueles que frequentam parques em busca de ar fresco poderiam sentir essa mesma sensação de bem-estar em suas próprias casas, graças ao cuidado com suas áreas verdes.
 
 Além disso, ao incentivar as pessoas a cuidar de seus próprios espaços, estamos oferecendo uma forma saudável de ocupar a mente, transformando essa prática em um hobby que alivia o estresse e combate a ansiedade. O impacto das chuvas intensas e das ondas de calor também seria reduzido, pois haveria mais áreas de vegetação, que ajudam a absorver a água e a proteger as casas contra danos climáticos.
 
 
-## Requisitos Técnicos:
+## Requisitos Técnicos🖥️:
 Os requisitos utilizados serão os seguintes: para o back-end, será utilizado PHP; no front-end, será usado Bootstrap; e para o armazenamento de dados, será empregado o MySQL.
