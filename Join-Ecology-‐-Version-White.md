@@ -1,6 +1,6 @@
 ![Logo do sistema](https://github.com/evillynnaiana/joinecology/blob/0188b3f920b34a77d645bbfad588c85ae1613afc/logo_white.png)
 
-## O tema do Sistema:
+## O tema do Sistema 🌳: 
 O tema abordará as questões socioambientais, considerando que nosso meio ambiente tem sofrido ataques intensos e está reagindo de maneira drástica. Entre os principais problemas estão as queimadas, a expansão industrial, o aquecimento global, o desmatamento e a poluição. O verdadeiro problema é que, infelizmente, muitas pessoas estão se unindo por causas equivocadas, contribuindo para a destruição de um dos nossos bens mais preciosos: o meio ambiente.
 
 ## Descrição do Sistema:
@@ -21,7 +21,7 @@ Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comp
 A Join Ecology será a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
 
-## Impacto Esperado:
+## Impacto Esperado 🏡:
 
 Os benefícios são muitos, começando pelo impacto direto na nossa qualidade de vida. Imagine poder sair de casa sem sentir o cheiro da poluição causada pelas queimadas ou ter a tranquilidade de deixar roupas no varal sem que elas fiquem impregnadas de fumaça. Aqueles que frequentam parques em busca de ar fresco poderiam sentir essa mesma sensação de bem-estar em suas próprias casas, graças ao cuidado com suas áreas verdes.
 
