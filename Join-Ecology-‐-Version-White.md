@@ -20,11 +20,11 @@ Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comp
 
 A Join Ecology será a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
-## Telas:
-Página Inicial
-Cadastro de pessoa 
-Cadastro de ambiente
-Tela de acompanhamento pessoal
+## Telas 🖥️:
+* Página Inicial
+* Cadastro de pessoa 
+* Cadastro de ambiente
+* Tela de acompanhamento pessoal
 
 ## Impacto Esperado 🏡:
 
@@ -33,5 +33,5 @@ Os benefícios são muitos, começando pelo impacto direto na nossa qualidade de
 Além disso, ao incentivar as pessoas a cuidar de seus próprios espaços, estamos oferecendo uma forma saudável de ocupar a mente, transformando essa prática em um hobby que alivia o estresse e combate a ansiedade. O impacto das chuvas intensas e das ondas de calor também seria reduzido, pois haveria mais áreas de vegetação, que ajudam a absorver a água e a proteger as casas contra danos climáticos.
 
 
-## Requisitos Técnicos🖥️:
+## Requisitos Técnicos🗂️:
 Os requisitos utilizados serão os seguintes: para o back-end, será utilizado PHP; no front-end, será usado Bootstrap; e para o armazenamento de dados, será empregado o MySQL.
