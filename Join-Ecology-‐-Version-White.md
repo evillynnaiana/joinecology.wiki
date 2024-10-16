@@ -21,10 +21,11 @@ Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comp
 A Join Ecology será a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
 ## Telas 🖥️:
-* Página Inicial
-* Cadastro de pessoa 
-* Cadastro de ambiente
-* Tela de acompanhamento pessoal
+* **Página Inicial:** Apresenta casos de sucesso, regras de participação e instruções para o cadastro. (Destinada a visitantes)
+* **Cadastro de Pessoa:** Formulário para registrar informações pessoais, com opção de incluir um cadastro de ambiente e fazer upload de imagens da área verde. (Destinada a usuários)
+* **Cadastro de Ambiente:** Tela para registrar um novo ambiente ou fazer modificações em cadastros existentes. (Destinada a usuários)
+* **Tela de Acompanhamento Pessoal:** Permite verificar o status da solicitação, como aprovação, análise e agendamento de visitas. (Destinada a usuários)
+* **Tela dos Cidadãos:** Área para administradores e governo analisarem os cadastros e solicitações.(Destinada para administrador)
 
 ## Impacto Esperado 🏡:
 
