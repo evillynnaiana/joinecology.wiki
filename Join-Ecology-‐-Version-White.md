@@ -20,6 +20,11 @@ Essa proposta também poderia ser aplicada a empresas. As empresas poderiam comp
 
 A Join Ecology será a plataforma responsável por gerenciar todo o processo entre o governo e os cidadãos, oferecendo interfaces para cadastro de usuários, registro de áreas verdes, acompanhamento das ações realizadas e divulgação de cases de sucesso.
 
+## Telas:
+Página Inicial
+Cadastro de pessoa 
+Cadastro de ambiente
+Tela de acompanhamento pessoal
 
 ## Impacto Esperado 🏡:
 
