@@ -35,4 +35,4 @@ Além disso, ao incentivar as pessoas a cuidar de seus próprios espaços, estam
 
 
 ## Requisitos Técnicos🗂️:
-Os requisitos utilizados serão os seguintes: para o back-end, será utilizado PHP; no front-end, será usado Bootstrap; e para o armazenamento de dados, será empregado o MySQL.
+Os requisitos utilizados serão os seguintes: para o back-end, será utilizado PHP; no front-end, será usado Bootstrap; PHPUnit para testes automatizados, e para o armazenamento de dados, será empregado o MySQL.
