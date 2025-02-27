@@ -13,3 +13,5 @@ Relação de 1 pra N:[vídeo_1_pra_n](https://youtu.be/re0uwQzdDaY)
 Upload de imagem:[vídeo_upload](https://youtu.be/MnLkXrZl-6E)
 
 Ajax: [vídeo ajax](https://youtu.be/8DjtLZhVGvA)
+
+NX N: https://youtu.be/IsTZ3-m2zPg
