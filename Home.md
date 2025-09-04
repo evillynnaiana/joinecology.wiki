@@ -12,3 +12,8 @@ Nesta documentação, você conhecerá o **Join Ecology**, um projeto que transf
 O Join Ecology é um sistema inovador destinado a governos, que permite gerenciar descontos no IPTU com base no cuidado que os cidadãos dedicam às áreas verdes. Essa abordagem não apenas incentiva a preservação ambiental, mas também promove uma comunidade mais unida e responsável.
 
 
+### Explore!
+
+Navegue pelo menu lateral e escolha o modelo de leitura que melhor se adapta ao seu navegador (claro ou escuro). Descubra como essa plataforma integra tecnologia e sustentabilidade, criando um impacto positivo em nosso mundo.
+
+**Juntos, podemos reverter a situação e cultivar um futuro mais verde!**
